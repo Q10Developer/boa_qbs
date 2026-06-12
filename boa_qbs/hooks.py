@@ -250,3 +250,9 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+scheduler_events = {
+    "daily": [
+        "boa_qbs.ai_intelligence_layer_gemini_ai.doctype.ai_execution_monitor.ai_execution_monitor.run_execution_monitor_scheduler"
+    ]
+}

@@ -1,0 +1,145 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-12 09:09:01.103767",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "monitor_title",
+  "ai_context_snapshot",
+  "dependency_risk",
+  "budget_risk",
+  "ai_recommended_intervention",
+  "monitoring_date",
+  "column_break_wrhf",
+  "execution_plan",
+  "delay_risk_score",
+  "resource_risk_score",
+  "overall_health",
+  "suggested_expert_consultation",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "execution_plan",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Execution Plan",
+   "options": "Execution Plan",
+   "reqd": 1
+  },
+  {
+   "fieldname": "dependency_risk",
+   "fieldtype": "Percent",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Dependency Risk Score"
+  },
+  {
+   "fieldname": "ai_recommended_intervention",
+   "fieldtype": "Small Text",
+   "label": "AI Recommended Intervention"
+  },
+  {
+   "fieldname": "column_break_wrhf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "delay_risk_score",
+   "fieldtype": "Percent",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Delay Risk Score"
+  },
+  {
+   "fieldname": "budget_risk",
+   "fieldtype": "Percent",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Budget Risk Score"
+  },
+  {
+   "fieldname": "monitor_title",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Monitor Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ai_context_snapshot",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "AI Context Snapshot",
+   "options": "AI Context Snapshot",
+   "reqd": 1
+  },
+  {
+   "fieldname": "monitoring_date",
+   "fieldtype": "Date",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Monitoring Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "resource_risk_score",
+   "fieldtype": "Percent",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Resource Risk Score"
+  },
+  {
+   "fieldname": "overall_health",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Overall Health",
+   "options": "\nGreen\nAmber\nRed",
+   "reqd": 1
+  },
+  {
+   "fieldname": "suggested_expert_consultation",
+   "fieldtype": "Small Text",
+   "label": "Suggested Expert Consultation"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "\nOpen\nReviewed\nActioned\nClosed",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-05-13 18:07:30.658965",
+ "modified_by": "Administrator",
+ "module": "AI Intelligence Layer Gemini AI",
+ "name": "AI Execution Monitor",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

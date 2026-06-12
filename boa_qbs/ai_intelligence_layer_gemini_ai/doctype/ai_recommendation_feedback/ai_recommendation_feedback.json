@@ -1,0 +1,131 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-05-13 18:18:22.264294",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "feedback_title",
+  "feedback_type",
+  "implemented_by",
+  "implementation_date",
+  "observed_outcome",
+  "observed_score",
+  "learning_note",
+  "weight_adjustment_suggested",
+  "ai_source_doctype",
+  "ai_source_name",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "feedback_title",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Feedback Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "feedback_type",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Feedback Type",
+   "options": "\nAccepted\nRejected\nModified\nHelpful but Not Used\nNot Relevant",
+   "reqd": 1
+  },
+  {
+   "fieldname": "implemented_by",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Implemented By",
+   "options": "User"
+  },
+  {
+   "fieldname": "implementation_date",
+   "fieldtype": "Date",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Implementation Date",
+   "mandatory_depends_on": "eval:doc.feedback_type==\"Modified\" || doc.feedback_type==\"Accepted\""
+  },
+  {
+   "fieldname": "observed_outcome",
+   "fieldtype": "Small Text",
+   "label": "Observed Outcome"
+  },
+  {
+   "fieldname": "observed_score",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Observed Score",
+   "options": "\nVery Poor\nPoor\nNeutral\nGood\nExcellent"
+  },
+  {
+   "fieldname": "learning_note",
+   "fieldtype": "Text Editor",
+   "label": "Learning Note"
+  },
+  {
+   "fieldname": "weight_adjustment_suggested",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Weight Adjustment Suggested",
+   "options": "\nIncrease\nMaintain\nReduce"
+  },
+  {
+   "fieldname": "ai_source_doctype",
+   "fieldtype": "Link",
+   "label": "AI Source Doctype",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "ai_source_name",
+   "fieldtype": "Dynamic Link",
+   "label": "AI Source Name",
+   "options": "ai_source_doctype"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "AI Recommendation Feedback",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-05-14 14:14:01.089891",
+ "modified_by": "Administrator",
+ "module": "AI Intelligence Layer Gemini AI",
+ "name": "AI Recommendation Feedback",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

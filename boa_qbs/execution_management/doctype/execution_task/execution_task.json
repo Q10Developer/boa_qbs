@@ -1,0 +1,141 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-11 17:23:42.552158",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ozoj",
+  "task_title",
+  "assigned_to",
+  "start_date",
+  "completion_",
+  "task_notes",
+  "amended_from",
+  "column_break_csbo",
+  "execution_plan",
+  "capability_partner",
+  "priority",
+  "due_date",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ozoj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Execution Task",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "task_title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Task Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "assigned_to",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Assigned To",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Start Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "completion_",
+   "fieldtype": "Percent",
+   "in_list_view": 1,
+   "label": "Completion %"
+  },
+  {
+   "fieldname": "task_notes",
+   "fieldtype": "Text Editor",
+   "label": "Task Notes"
+  },
+  {
+   "fieldname": "column_break_csbo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "execution_plan",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Execution Plan",
+   "options": "Execution Plan",
+   "reqd": 1
+  },
+  {
+   "fieldname": "capability_partner",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Capability Partner",
+   "options": "Capability Partner"
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Priority",
+   "options": "\nHigh\nMedium\nLow",
+   "reqd": 1
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Due Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "\nOpen\nIn Progress\nCompleted\nDelayed",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-05-02 15:36:29.721965",
+ "modified_by": "Administrator",
+ "module": "Execution Management",
+ "name": "Execution Task",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

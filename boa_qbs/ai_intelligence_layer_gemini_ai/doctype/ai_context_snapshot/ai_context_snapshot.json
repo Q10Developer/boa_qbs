@@ -1,0 +1,174 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-05-13 17:03:12.309258",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "snapshot_title",
+  "context_type",
+  "reference_doctype",
+  "reference_name",
+  "strategic_theme",
+  "strategic_initiative",
+  "business_stage",
+  "industry",
+  "company_context_json",
+  "prompt_template_version",
+  "triggered_by",
+  "trigger_datetime",
+  "gemini_model_used",
+  "status"
+ ],
+ "fields": [
+  {
+   "description": "Human-readable title",
+   "fieldname": "snapshot_title",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Snapshot Title",
+   "reqd": 1
+  },
+  {
+   "description": "Determines prompt family",
+   "fieldname": "context_type",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Context Type",
+   "options": "Theme\nInitiative\nExecution Review\nDecision Review\nLearning Cycle",
+   "reqd": 1
+  },
+  {
+   "description": "DocType name",
+   "fieldname": "reference_doctype",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Reference Doctype",
+   "options": "DocType",
+   "reqd": 1
+  },
+  {
+   "description": "Target document",
+   "fieldname": "reference_name",
+   "fieldtype": "Dynamic Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Reference Name",
+   "options": "reference_doctype",
+   "reqd": 1
+  },
+  {
+   "fieldname": "strategic_theme",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Strategic Theme",
+   "options": "Strategic Theme"
+  },
+  {
+   "fieldname": "strategic_initiative",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Strategic Initiative",
+   "options": "Strategic Initiative"
+  },
+  {
+   "fieldname": "business_stage",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Business Stage",
+   "options": "Startup\nGrowth\nScale\nMature",
+   "reqd": 1
+  },
+  {
+   "fieldname": "industry",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Industry",
+   "reqd": 1
+  },
+  {
+   "description": "Structured compiled context",
+   "fieldname": "company_context_json",
+   "fieldtype": "Code",
+   "label": "Company Context JSON",
+   "reqd": 1
+  },
+  {
+   "fieldname": "prompt_template_version",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Prompt Template Version",
+   "reqd": 1
+  },
+  {
+   "fieldname": "triggered_by",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Triggered By",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "trigger_datetime",
+   "fieldtype": "Datetime",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Trigger Datetime",
+   "reqd": 1
+  },
+  {
+   "description": "Example: gemini-1.5-pro",
+   "fieldname": "gemini_model_used",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Gemini Model Used",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Draft\nSent\nResponse Received\nError",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-05-18 11:07:13.713553",
+ "modified_by": "Administrator",
+ "module": "AI Intelligence Layer Gemini AI",
+ "name": "AI Context Snapshot",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

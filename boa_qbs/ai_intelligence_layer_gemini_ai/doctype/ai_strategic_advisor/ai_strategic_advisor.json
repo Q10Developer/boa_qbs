@@ -1,0 +1,163 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-12 09:03:54.335936",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "advisor_title",
+  "strategic_theme",
+  "ai_context_snapshot",
+  "business_stage",
+  "industry_type",
+  "recommended_expert_summary",
+  "ai_knowledge_sources",
+  "ai_risk_indicators",
+  "suggested_initiative_summary",
+  "risk_summary",
+  "recommended_first_steps",
+  "confidence_score",
+  "recommendation_status",
+  "review_notes",
+  "reviewed_by",
+  "reviewed_on"
+ ],
+ "fields": [
+  {
+   "fieldname": "strategic_theme",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Strategic Theme",
+   "options": "Strategic Theme",
+   "reqd": 1
+  },
+  {
+   "fieldname": "business_stage",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Business Stage",
+   "options": "Startup\nGrowth\nScale\nMature",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ai_knowledge_sources",
+   "fieldtype": "Small Text",
+   "label": "AI Knowledge Sources"
+  },
+  {
+   "fieldname": "industry_type",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Industry Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ai_risk_indicators",
+   "fieldtype": "Small Text",
+   "label": "AI Risk Indicators"
+  },
+  {
+   "fieldname": "confidence_score",
+   "fieldtype": "Percent",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Confidence Score"
+  },
+  {
+   "fieldname": "advisor_title",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Advisor Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ai_context_snapshot",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "AI Context Snapshot",
+   "options": "AI Context Snapshot",
+   "reqd": 1
+  },
+  {
+   "fieldname": "recommended_expert_summary",
+   "fieldtype": "Small Text",
+   "label": "Recommended Expert Summary"
+  },
+  {
+   "fieldname": "suggested_initiative_summary",
+   "fieldtype": "Small Text",
+   "label": "Suggested Initiative Summary"
+  },
+  {
+   "fieldname": "risk_summary",
+   "fieldtype": "Small Text",
+   "label": "Risk Summary"
+  },
+  {
+   "fieldname": "recommended_first_steps",
+   "fieldtype": "Text Editor",
+   "label": "Recommended First Steps"
+  },
+  {
+   "fieldname": "recommendation_status",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Recommendation Status",
+   "options": "Open\nReviewed\nAccepted\nPartially Accepted\nRejected",
+   "reqd": 1
+  },
+  {
+   "fieldname": "review_notes",
+   "fieldtype": "Small Text",
+   "label": "Review Notes"
+  },
+  {
+   "fieldname": "reviewed_by",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Reviewed By",
+   "options": "User"
+  },
+  {
+   "fieldname": "reviewed_on",
+   "fieldtype": "Datetime",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Reviewed On"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-05-13 19:02:35.140512",
+ "modified_by": "Administrator",
+ "module": "AI Intelligence Layer Gemini AI",
+ "name": "AI Strategic Advisor",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

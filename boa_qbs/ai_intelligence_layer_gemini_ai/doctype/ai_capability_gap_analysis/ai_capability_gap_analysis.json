@@ -1,0 +1,142 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "AI-CG-.YYYY.-#####",
+ "creation": "2026-05-13 16:14:37.631581",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "analysis_title",
+  "strategic_initiative",
+  "ai_context_snapshot",
+  "required_capability_summary",
+  "available_capability_summary",
+  "capability_gap_score",
+  "suggested_milestone_structure",
+  "risk_level",
+  "execution_risks",
+  "suggested_outcome_metrics",
+  "ai_recommendation",
+  "status",
+  "suggested_hiring__engagement_mode"
+ ],
+ "fields": [
+  {
+   "fieldname": "analysis_title",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Analysis Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "strategic_initiative",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Strategic Initiative",
+   "options": "Strategic Initiative",
+   "reqd": 1
+  },
+  {
+   "fieldname": "required_capability_summary",
+   "fieldtype": "Text Editor",
+   "label": "Required Capability Summary",
+   "reqd": 1
+  },
+  {
+   "fieldname": "available_capability_summary",
+   "fieldtype": "Text Editor",
+   "label": "Available Capability Summary",
+   "reqd": 1
+  },
+  {
+   "fieldname": "capability_gap_score",
+   "fieldtype": "Percent",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Capability Gap Score"
+  },
+  {
+   "fieldname": "risk_level",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Risk Level",
+   "options": "Low\nMedium\nHigh\nCritical",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ai_recommendation",
+   "fieldtype": "Text Editor",
+   "label": "AI Recommendation"
+  },
+  {
+   "fieldname": "suggested_hiring__engagement_mode",
+   "fieldtype": "Small Text",
+   "label": "Suggested Hiring / Engagement Mode"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Open\nReviewed\nActioned\nClosed",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ai_context_snapshot",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "AI Context Snapshot",
+   "options": "AI Context Snapshot",
+   "reqd": 1
+  },
+  {
+   "fieldname": "suggested_milestone_structure",
+   "fieldtype": "Text Editor",
+   "label": "Suggested Milestone Structure"
+  },
+  {
+   "fieldname": "suggested_outcome_metrics",
+   "fieldtype": "Text Editor",
+   "label": "Suggested Outcome Metrics"
+  },
+  {
+   "fieldname": "execution_risks",
+   "fieldtype": "Text Editor",
+   "label": "Execution Risks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-05-27 09:33:02.598868",
+ "modified_by": "Administrator",
+ "module": "AI Intelligence Layer Gemini AI",
+ "name": "AI Capability Gap Analysis",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

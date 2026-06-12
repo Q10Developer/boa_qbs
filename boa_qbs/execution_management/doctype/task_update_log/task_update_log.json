@@ -1,0 +1,61 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-11 17:31:50.108799",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "update_date",
+  "progress_notes",
+  "column_break_runf",
+  "updated_by",
+  "completion_"
+ ],
+ "fields": [
+  {
+   "fieldname": "update_date",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Update Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "progress_notes",
+   "fieldtype": "Small Text",
+   "label": "Progress Notes"
+  },
+  {
+   "fieldname": "column_break_runf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "updated_by",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Updated By",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "completion_",
+   "fieldtype": "Percent",
+   "label": "Completion %"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-03-11 17:33:29.090513",
+ "modified_by": "Administrator",
+ "module": "Execution Management",
+ "name": "Task Update Log",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

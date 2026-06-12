@@ -1,0 +1,72 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-05-13 20:44:57.555845",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "initiative_title",
+  "rationale",
+  "priority",
+  "time_horizon",
+  "expected_business_outcome",
+  "suggested_owner_role"
+ ],
+ "fields": [
+  {
+   "fieldname": "initiative_title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Initiative Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rationale",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Rationale",
+   "reqd": 1
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Priority",
+   "options": "High\nMedium\nLow",
+   "reqd": 1
+  },
+  {
+   "fieldname": "time_horizon",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Time Horizon",
+   "options": "0-30 Days\n31-90 Days\n3-6 Months\n6-12 Months",
+   "reqd": 1
+  },
+  {
+   "fieldname": "expected_business_outcome",
+   "fieldtype": "Small Text",
+   "label": "Expected Business Outcome"
+  },
+  {
+   "fieldname": "suggested_owner_role",
+   "fieldtype": "Data",
+   "label": "Suggested Owner Role"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-05-14 11:30:42.696007",
+ "modified_by": "Administrator",
+ "module": "AI Intelligence Layer Gemini AI",
+ "name": "AI Suggested Initiative",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

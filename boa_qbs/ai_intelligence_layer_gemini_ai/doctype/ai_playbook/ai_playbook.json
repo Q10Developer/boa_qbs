@@ -1,0 +1,129 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-05-14 08:23:30.394780",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "playbook_title",
+  "indurstry",
+  "business_stage",
+  "theme_pattern",
+  "recommended_experts",
+  "standard_intiatives",
+  "standard_metrics",
+  "playbook_confidence",
+  "version",
+  "status",
+  "approved_by"
+ ],
+ "fields": [
+  {
+   "fieldname": "playbook_title",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Playbook Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "indurstry",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Indurstry",
+   "reqd": 1
+  },
+  {
+   "fieldname": "business_stage",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Business Stage",
+   "options": "\nStartup\nGrowth\nScale\nMature",
+   "reqd": 1
+  },
+  {
+   "fieldname": "theme_pattern",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Theme Pattern",
+   "reqd": 1
+  },
+  {
+   "fieldname": "recommended_experts",
+   "fieldtype": "Text Editor",
+   "label": "Recommended Experts"
+  },
+  {
+   "fieldname": "standard_intiatives",
+   "fieldtype": "Text Editor",
+   "label": "Standard Intiatives"
+  },
+  {
+   "fieldname": "standard_metrics",
+   "fieldtype": "Text Editor",
+   "label": "Standard Metrics"
+  },
+  {
+   "fieldname": "playbook_confidence",
+   "fieldtype": "Percent",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Playbook Confidence"
+  },
+  {
+   "fieldname": "version",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Version",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "\nDraft\nUnder Review\nApproved\nArchived",
+   "reqd": 1
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Approved By",
+   "options": "User"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-05-14 08:29:21.374146",
+ "modified_by": "Administrator",
+ "module": "AI Intelligence Layer Gemini AI",
+ "name": "AI Playbook",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

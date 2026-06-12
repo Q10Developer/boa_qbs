@@ -1,0 +1,108 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-12 08:59:43.029925",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_glfa",
+  "decision_title",
+  "decision_maker",
+  "expected_outcome",
+  "amended_from",
+  "column_break_vjzu",
+  "strategic_initiative",
+  "decision_date",
+  "decision_description"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_glfa",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Decision Log",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "decision_title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Decision Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "decision_maker",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Decision Maker",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "expected_outcome",
+   "fieldtype": "Small Text",
+   "label": "Expected Outcome"
+  },
+  {
+   "fieldname": "column_break_vjzu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "strategic_initiative",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Strategic Initiative",
+   "options": "Strategic Initiative",
+   "reqd": 1
+  },
+  {
+   "fieldname": "decision_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Decision Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "decision_description",
+   "fieldtype": "Text Editor",
+   "label": "Decision Description",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-03-12 09:03:09.322232",
+ "modified_by": "Administrator",
+ "module": "Decision Intelligence",
+ "name": "Decision Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
